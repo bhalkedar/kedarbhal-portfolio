@@ -1,7 +1,7 @@
 
 @font-face {
   font-family: "PortfolioFont";
-  src: url("public/Fonts/Quera.otf") format("opentype");
+  src: url("./Fonts/Quera.otf") format("opentype");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
