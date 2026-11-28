@@ -1,0 +1,86 @@
+
+@font-face {
+  font-family: "PortfolioFont";
+  src: url("public/Fonts/Quera.otf") format("opentype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  font-family: "PortfolioFont", sans-serif;
+  color: #28301C;
+  background: #D2CF9A;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.home-placeholder {
+  max-width: 1200px;
+  margin: auto;
+  padding: 120px 6%;
+}
+
+.home-placeholder p {
+  color: #9A7E3B;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.home-placeholder h1 {
+  max-width: 650px;
+  margin-top: 25px;
+  font-size: clamp(38px, 6vw, 75px);
+  line-height: 1.1;
+  font-weight: 600;
+}
+
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #9A7E3B;
+  transform-origin: left;
+  z-index: 9999;
+}
+
+body {
+  padding-top: 112px;
+}
+
+html {
+  scroll-padding-top: 125px;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-top: 96px;
+  }
+
+  html {
+    scroll-padding-top: 110px;
+  }
+}
+
+.contact-heading,.hero-heading , .skills-heading ,.education-heading , .projects-heading ,h2 span {
+  letter-spacing: 1.2px!important;
+  /* word-spacing: 2px!important; */
+}
