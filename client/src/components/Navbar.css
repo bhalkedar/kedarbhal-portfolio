@@ -288,6 +288,10 @@
     transition-delay: 0.23s;
   }
 
+  .nav-content.open .nav-links a:nth-child(5) {
+    transition-delay: 0.28s;
+  }
+
   /* Contact button */
 
   .nav-contact {

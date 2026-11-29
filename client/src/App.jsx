@@ -10,6 +10,7 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import SmoothScroll from "./components/SmoothScroll";
 import Loader from "./components/Loader";
+import Business from "./components/Business";
 
 function App() {
   const [isLoading, setIsLoading] = useState(true);
@@ -31,6 +32,7 @@ function App() {
       <About />
       <Skills />
       <Projects />
+      <Business />
       <Education />
       <Contact />
       <Footer />
